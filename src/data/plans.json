@@ -1,0 +1,104 @@
+{
+  "data": [
+    {
+      "id": "data-1gb",
+      "name": "1GB Daily",
+      "price": "৳15",
+      "validity": "1 Day",
+      "data": "1GB",
+      "ussd": "*111*15#",
+      "popular": false
+    },
+    {
+      "id": "data-3gb",
+      "name": "3GB Weekly",
+      "price": "৳50",
+      "validity": "7 Days",
+      "data": "3GB",
+      "ussd": "*111*50#",
+      "popular": true
+    },
+    {
+      "id": "data-10gb",
+      "name": "10GB Monthly",
+      "price": "৳149",
+      "validity": "30 Days",
+      "data": "10GB",
+      "ussd": "*111*149#",
+      "popular": false
+    },
+    {
+      "id": "data-25gb",
+      "name": "25GB Monthly",
+      "price": "৳299",
+      "validity": "30 Days",
+      "data": "25GB",
+      "ussd": "*111*299#",
+      "popular": true
+    }
+  ],
+  "combo": [
+    {
+      "id": "combo-starter",
+      "name": "Starter Pack",
+      "price": "৳99",
+      "validity": "30 Days",
+      "data": "2GB",
+      "voice": "100 min",
+      "sms": "50 SMS",
+      "ussd": "*111*99#",
+      "popular": false
+    },
+    {
+      "id": "combo-premium",
+      "name": "Premium Pack",
+      "price": "৳299",
+      "validity": "30 Days",
+      "data": "10GB",
+      "voice": "500 min",
+      "sms": "200 SMS",
+      "ussd": "*111*299#",
+      "popular": true
+    },
+    {
+      "id": "combo-ultimate",
+      "name": "Ultimate Pack",
+      "price": "৳599",
+      "validity": "30 Days",
+      "data": "25GB",
+      "voice": "Unlimited",
+      "sms": "500 SMS",
+      "ussd": "*111*599#",
+      "popular": false
+    }
+  ],
+  "voice": [
+    {
+      "id": "voice-100min",
+      "name": "Voice 100",
+      "price": "৳30",
+      "validity": "7 Days",
+      "voice": "100 min",
+      "ussd": "*111*30#",
+      "popular": false
+    },
+    {
+      "id": "voice-300min",
+      "name": "Voice 300",
+      "price": "৳75",
+      "validity": "15 Days",
+      "voice": "300 min",
+      "ussd": "*111*75#",
+      "popular": true
+    },
+    {
+      "id": "voice-unlimited",
+      "name": "Unlimited Voice",
+      "price": "৳199",
+      "validity": "30 Days",
+      "voice": "Unlimited",
+      "ussd": "*111*199#",
+      "popular": false
+    }
+  ]
+}

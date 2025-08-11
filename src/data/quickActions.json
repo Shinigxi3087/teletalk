@@ -1,0 +1,50 @@
+[
+  {
+    "id": "recharge",
+    "title": "Recharge",
+    "description": "Add balance to your account",
+    "icon": "CreditCard",
+    "ussd": "*121#",
+    "color": "primary"
+  },
+  {
+    "id": "balance",
+    "title": "Check Balance",
+    "description": "View current balance and usage",
+    "icon": "Wallet",
+    "ussd": "*152#",
+    "color": "secondary"
+  },
+  {
+    "id": "data",
+    "title": "Buy Data",
+    "description": "Purchase internet packages",
+    "icon": "Wifi",
+    "ussd": "*111#",
+    "color": "primary"
+  },
+  {
+    "id": "port",
+    "title": "Port to Teletalk",
+    "description": "Keep your number, switch network",
+    "icon": "ArrowLeftRight",
+    "ussd": "PORT<space>number to 16321",
+    "color": "accent"
+  },
+  {
+    "id": "esim",
+    "title": "eSIM Info",
+    "description": "Learn about digital SIM cards",
+    "icon": "Smartphone",
+    "ussd": "Visit Teletalk Center",
+    "color": "secondary"
+  },
+  {
+    "id": "selfcare",
+    "title": "Self-Care App",
+    "description": "Manage account digitally",
+    "icon": "Settings",
+    "ussd": "Download from Play Store",
+    "color": "primary"
+  }
+]

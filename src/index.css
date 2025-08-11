@@ -1,0 +1,209 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Teletalk Design System */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Teletalk Brand Colors */
+    --teletalk-primary: 152 85% 42%;  /* #1DBF73 */
+    --teletalk-primary-dark: 152 87% 26%;  /* #0A7F4F */
+    --teletalk-mint: 152 61% 89%;  /* #DDF7EA */
+    --teletalk-mint-light: 152 50% 95%;
+    
+    /* Core System Colors */
+    --background: 0 0% 100%;
+    --foreground: 217 32% 17%;  /* #0F172A */
+    
+    --card: 0 0% 100%;
+    --card-foreground: 217 32% 17%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 217 32% 17%;
+    
+    --primary: 152 85% 42%;  /* Teletalk green */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 152 61% 89%;  /* Mint */
+    --secondary-foreground: 152 87% 26%;
+    
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 25% 27%;  /* #475569 */
+    
+    --accent: 152 61% 89%;
+    --accent-foreground: 152 87% 26%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 152 85% 42%;
+    
+    /* Design Tokens */
+    --radius: 1rem;
+    --radius-card: 1rem;
+    --radius-button: 0.75rem;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--teletalk-primary)), hsl(var(--teletalk-primary-dark)));
+    --gradient-mint: linear-gradient(135deg, hsl(var(--teletalk-mint)), hsl(var(--teletalk-mint-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--teletalk-mint-light)), hsl(var(--background)));
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(var(--teletalk-primary) / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(var(--teletalk-primary) / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(var(--teletalk-primary) / 0.1);
+    --shadow-glow: 0 0 0 1px hsl(var(--teletalk-primary) / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  
+  .dark {
+    --background: 217 32% 17%;
+    --foreground: 0 0% 100%;
+    --card: 217 32% 17%;
+    --card-foreground: 0 0% 100%;
+    --popover: 217 32% 17%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 152 85% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 152 87% 26%;
+    --secondary-foreground: 152 61% 89%;
+    --muted: 215 25% 27%;
+    --muted-foreground: 220 14% 96%;
+    --accent: 152 87% 26%;
+    --accent-foreground: 152 61% 89%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
+    --ring: 152 85% 42%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+  }
+}
+
+@layer components {
+  /* Teletalk Component Styles */
+  .teletalk-gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .teletalk-gradient-mint {
+    background: var(--gradient-mint);
+  }
+  
+  .teletalk-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .teletalk-shadow-sm {
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .teletalk-shadow-md {
+    box-shadow: var(--shadow-md);
+  }
+  
+  .teletalk-shadow-lg {
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .teletalk-shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .teletalk-transition {
+    transition: var(--transition-smooth);
+  }
+  
+  .teletalk-transition-fast {
+    transition: var(--transition-fast);
+  }
+  
+  /* Animations */
+  .float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+  
+  .slide-down {
+    animation: slideDown 0.5s ease-out forwards;
+  }
+}
+
+@layer utilities {
+  /* Custom animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+  }
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+  
+  .animate-marquee {
+    animation: marquee 20s linear infinite;
+  }
+  
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+}
